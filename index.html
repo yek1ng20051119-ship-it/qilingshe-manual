@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>七灵蛇产品说明书</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #050505;
+      --panel: #101010;
+      --line: #c78b25;
+      --gold: #f3bd4f;
+      --text: #f6f3ec;
+      --muted: #cfc6b7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      letter-spacing: 0;
+    }
+    .wrap { width: min(980px, 100%); margin: 0 auto; padding: 28px 16px 44px; }
+    header { padding: 30px 0 24px; text-align: center; border-bottom: 1px solid rgba(243, 189, 79, 0.35); }
+    .brand {
+      margin: 0;
+      font-size: clamp(42px, 12vw, 92px);
+      line-height: 0.9;
+      font-weight: 900;
+      color: var(--gold);
+      letter-spacing: 8px;
+      text-shadow: 0 2px 0 #8c5a16, 0 12px 36px rgba(243, 189, 79, 0.22);
+    }
+    .subtitle { margin: 18px 0 0; font-size: clamp(22px, 5vw, 34px); font-weight: 800; }
+    .note { margin: 10px auto 0; max-width: 680px; color: var(--muted); font-size: 15px; line-height: 1.8; }
+    main { display: grid; gap: 16px; margin-top: 18px; }
+    section { padding: 18px; background: var(--panel); border: 1px solid rgba(243, 189, 79, 0.28); border-radius: 8px; }
+    h2 { margin: 0 0 16px; color: var(--gold); font-size: 22px; line-height: 1.25; }
+    ol, ul { margin: 0; padding-left: 0; list-style: none; }
+    li { display: flex; gap: 12px; align-items: flex-start; padding: 13px 0; border-top: 1px dashed rgba(243, 189, 79, 0.36); line-height: 1.6; font-size: 17px; }
+    li:first-child { border-top: 0; padding-top: 0; }
+    .num, .dot { flex: 0 0 auto; display: inline-grid; place-items: center; width: 30px; height: 30px; border: 2px solid var(--gold); border-radius: 50%; color: var(--gold); font-weight: 800; line-height: 1; }
+    .dot { width: 22px; height: 22px; margin-top: 3px; background: var(--gold); border-width: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+    .item { padding: 14px 12px; border: 1px solid rgba(243, 189, 79, 0.3); border-radius: 8px; text-align: center; color: var(--text); background: #080808; font-size: 16px; line-height: 1.55; }
+    .warranty { display: grid; gap: 12px; color: var(--muted); font-size: 17px; line-height: 1.7; }
+    .manual-image { display: block; width: 100%; height: auto; border: 1px solid rgba(243, 189, 79, 0.35); border-radius: 8px; background: #000; }
+    footer { margin-top: 18px; color: #9f9688; text-align: center; font-size: 13px; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1 class="brand">LYSE</h1>
+      <p class="subtitle">七灵蛇产品说明书</p>
+      <p class="note">显示器安装、包装配件、注意事项及保修信息。使用前请仔细阅读注意事项。</p>
+    </header>
+    <main>
+      <section>
+        <h2>安装步骤</h2>
+        <ol>
+          <li><span class="num">1</span><span>安装显示器支架</span></li>
+          <li><span class="num">2</span><span>连接电源适配器</span></li>
+          <li><span class="num">3</span><span>连接 HDMI / DP 视频线</span></li>
+          <li><span class="num">4</span><span>开机并调整 OSD 菜单</span></li>
+          <li><span class="num">5</span><span>使用前请阅读注意事项</span></li>
+        </ol>
+      </section>
+      <section>
+        <h2>包装配件</h2>
+        <div class="grid" aria-label="包装配件列表">
+          <div class="item">显示器 x 1</div>
+          <div class="item">支架 x 1</div>
+          <div class="item">电源适配器 x 1</div>
+          <div class="item">视频连接线 x 1</div>
+          <div class="item">说明书 x 1</div>
+        </div>
+      </section>
+      <section>
+        <h2>注意事项</h2>
+        <ul>
+          <li><span class="dot"></span><span>请勿挤压液晶屏幕</span></li>
+          <li><span class="dot"></span><span>请勿在潮湿环境使用</span></li>
+          <li><span class="dot"></span><span>请勿私自拆机</span></li>
+          <li><span class="dot"></span><span>请使用原装电源适配器</span></li>
+          <li><span class="dot"></span><span>长时间不用请断开电源</span></li>
+        </ul>
+      </section>
+      <section>
+        <h2>保修信息</h2>
+        <div class="warranty">
+          <div>产品型号：请按实际产品填写</div>
+          <div>SN 序列号：请按实际产品填写</div>
+          <div>购买日期：请按实际购买日期填写</div>
+          <div>经销商：请按实际经销商填写</div>
+          <div>保修期限：整机五年（人为损坏除外）</div>
+        </div>
+      </section>
+      <section>
+        <h2>原始说明书图片</h2>
+        <img class="manual-image" src="qilingshe-manual.png" alt="七灵蛇产品说明书原图">
+      </section>
+    </main>
+    <footer>LYSE 七灵蛇产品说明书</footer>
+  </div>
+</body>
+</html>
